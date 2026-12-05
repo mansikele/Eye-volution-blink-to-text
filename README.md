@@ -81,7 +81,7 @@ pip install -r requirements.txt
 ### 4. Run the Application
 
 ```bash
-python EyeVolution_FFinal.py
+python EyeVolution_FinalFinal.py
 ```
 
 ## 💻 System Requirements
@@ -110,7 +110,7 @@ The system is an academic assistive communication prototype and should not be tr
 ## 👩‍💻 Author
 
 **Mansi Kele**  
-Computer Engineering Graduate | Aspiring Data Analyst
+Computer Engineer | Data Analyst
 
 ---
 
