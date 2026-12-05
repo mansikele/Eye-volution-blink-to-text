@@ -44,6 +44,7 @@ The application supports keyboard controls for navigation and testing.
 
 ## 📂 Project Structure
 
+```text
 Eye-volution-blink-to-text/
 │
 ├── EyeVolution_FFinal.py
