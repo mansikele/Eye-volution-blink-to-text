@@ -44,8 +44,7 @@ The application supports keyboard controls for navigation and testing.
 
 ## 📂 Project Structure
 
-```text
-EyeVolution/
+Eye-volution-blink-to-text/
 │
 ├── EyeVolution_FFinal.py
 ├── requirements.txt
@@ -53,10 +52,17 @@ EyeVolution/
 ├── .gitignore
 │
 └── Assets/
-    ├── project-banner.png
     ├── main-interface.png
     └── analytics-dashboard.png
 ```
+
+## 📸 Project Screenshots
+
+### Main Interface
+![EYEVolution Main Interface](Assets/main-interface.png)
+
+### Analytics Dashboard
+![EYEVolution Analytics Dashboard](Assets/analytics-dashboard.png)
 
 ## 🚀 Installation and Setup
 
