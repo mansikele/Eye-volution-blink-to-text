@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Additional project-specific exclusions
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
