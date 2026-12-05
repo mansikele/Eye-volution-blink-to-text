@@ -1,6 +1,6 @@
-# 👁️ EYEVolution – Eye-Blink Based Assistive Communication System
+# 👁️ EyeVolution – Eye-Blink Based Assistive Communication System
 
-EYEVolution is a Python-based assistive communication system designed to help individuals with speech or mobility difficulties communicate using eye blinks.
+EyeVolution is a Python-based assistive communication system designed to help individuals with speech or mobility difficulties communicate using eye blinks.
 
 The system uses real-time eye tracking and blink detection to interpret different blink patterns and convert them into meaningful commands. It also provides voice output and visual feedback to support communication.
 
@@ -93,12 +93,6 @@ python EyeVolution_FinalFinal.py
 - Internet connection for installing dependencies
 
 **Note:** The voice output uses Windows PowerShell System.Speech.
-
-## ⚠️ Important Note
-
-The emergency alert feature in this GitHub version provides local on-screen and voice alerts only. It does not send SMS messages or use Twilio integration.
-
-The system is an academic assistive communication prototype and should not be treated as a certified medical or emergency-response device.
 
 ## 🔮 Future Scope
 
