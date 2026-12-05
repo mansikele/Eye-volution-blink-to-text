@@ -63,7 +63,7 @@ EyeVolution/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_REPOSITORY_LINK
+git clone https://github.com/mansikele/Eye-volution-blink-to-text.git
 ```
 
 ### 2. Navigate to the Project Folder
